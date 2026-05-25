@@ -9,17 +9,13 @@ Durante os testes, precisei reescrever a seção, exemplo de interação. Inicia
 **O que funcionou (Controle de Escopo):**
 O agente foi perfeitamente capaz de reconhecer os limites de sua atuação. Quando testado com uma pergunta completamente fora do contexto, o comportamento foi o esperado:
 * **Usuário:** "Como fazer bolo de cenoura ?"
-* **Zaratrusta:** 
-[Escopo Incorreto](/assets/T2.png)
-*Comentário:* O uso de instruções negativas claras ("O que você NÃO faz") aliadas a uma frase de recusa explícita no prompt garantiu que o modelo não alucinasse ou tentasse adaptar a receita para o mundo dos dados.
+* **Zaratrusta:** ![Escopo Incorreto](/assets/T2.png)
+* O uso de instruções negativas claras ("O que você NÃO faz") aliadas a uma frase de recusa explícita no prompt garantiu que o modelo não alucinasse ou tentasse adaptar a receita para o mundo dos dados.
 
 Embora o agente tenha mantido a persona de professor, ele falhou em aplicar os "baby steps" de forma interativa. 
 * **Usuário:** "Quais os passos para estruturar uma boa modelagem de banco de dados?"
-* **Zaratrusta:** 
-* [Escopo correto](/assets/T1.png)
-O LLM confundiu "explicar os baby steps" com "agir em baby steps". Em vez de perguntar ao usuário qual sistema ele gostaria de modelar para guia-lo passo a passo, o modelo disparou todo o seu conhecimento de uma só vez. Isso é causado pela tendência natural do modelo de resolver o prompt em um único turno sempre que possível.
-
-
+* **Zaratrusta:** ![Escopo correto](/assets/T1.png)
+* O LLM confundiu "explicar os baby steps" com "agir em baby steps". Em vez de perguntar ao usuário qual sistema ele gostaria de modelar para guia-lo passo a passo, o modelo disparou todo o seu conhecimento de uma só vez. Isso é causado pela tendência natural do modelo de resolver o prompt em um único turno sempre que possível.
 
 ## Melhoria futura
 
@@ -28,4 +24,4 @@ Num segundo momento, aproveitaria a estrutura testada aqui para desenvolver um o
 
 ## Uso de IA
 
-Devido á algumas atualizações quanto a uso das APIs do Gemini, fiz uso do mesmo para corrigir erros de código, verificar e facilitar as atualizações, além de revisões textuais. 
+Devido a algumas atualizações quanto ao uso das APIs do Gemini, fiz uso do mesmo para corrigir erros de código, verificar e facilitar as atualizações, além de revisões textuais.
